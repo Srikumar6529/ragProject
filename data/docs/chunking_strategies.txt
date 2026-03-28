@@ -1,0 +1,25 @@
+Chunking strategies are important in Retrieval-Augmented Generation systems because they affect retrieval quality, context relevance, and downstream answer accuracy.
+
+Common chunking strategies include:
+
+1. Fixed-size chunking:
+Documents are split into chunks of a fixed number of characters or tokens. This is simple and fast, but it may break important ideas across chunk boundaries.
+
+2. Overlapping chunking:
+Chunks are created with some overlap between adjacent segments. This helps preserve context when important information spans boundaries, but increases storage and retrieval redundancy.
+
+3. Sentence-based chunking:
+Documents are split by sentence boundaries. This produces more natural chunks and avoids cutting sentences in half, but chunk lengths may become inconsistent.
+
+4. Paragraph-based chunking:
+Each paragraph becomes a chunk. This works well for structured documents where each paragraph focuses on one idea.
+
+5. Recursive chunking:
+A document is split hierarchically, for example by section, then paragraph, then sentence, until the desired size is reached. This often preserves meaning better than naive fixed-size chunking.
+
+6. Semantic chunking:
+Chunks are created based on meaning rather than fixed length. Sentences that discuss the same topic are grouped together. This can improve retrieval quality but is more complex to implement.
+
+Choosing the right chunking strategy depends on the use case, document structure, embedding model, and latency constraints.
+
+In many practical RAG systems, overlapping fixed-size chunking is used as a strong baseline because it is simple and performs reasonably well.

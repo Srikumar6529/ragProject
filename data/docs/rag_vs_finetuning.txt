@@ -1,0 +1,19 @@
+RAG and fine-tuning are two different ways to improve language model performance.
+
+Retrieval-Augmented Generation (RAG) improves answers by retrieving external information at inference time and providing it as context to the model. This allows the system to use up-to-date, domain-specific knowledge without changing the model weights.
+
+Fine-tuning improves a model by training it further on task-specific or domain-specific data. This changes the model's parameters so that it becomes better at a particular style, format, or task.
+
+RAG is often preferred over fine-tuning when:
+1. Knowledge changes frequently
+2. External documents must be cited or traced
+3. Lower training cost is desired
+4. Teams want to update knowledge without retraining the model
+
+Fine-tuning is often preferred when:
+1. The task requires consistent behavior or formatting
+2. The model must learn a specific style or domain pattern
+3. Low-latency inference is important after training
+4. The improvement needed is behavioral rather than knowledge retrieval
+
+In practice, RAG and fine-tuning can also be combined. A fine-tuned model can still use retrieval to access current or proprietary information.

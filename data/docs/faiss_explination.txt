@@ -1,0 +1,22 @@
+FAISS (Facebook AI Similarity Search) is a library for efficient similarity search and clustering of dense vectors.
+
+It is commonly used in machine learning applications to perform nearest neighbor search on high-dimensional data.
+
+FAISS supports multiple types of indexes, including:
+
+- IndexFlatL2: A simple index that performs brute-force L2 distance search.
+- IndexIVF: An inverted file index for faster approximate search.
+- HNSW: A graph-based index for efficient approximate nearest neighbor search.
+
+In a typical RAG system, FAISS is used to store embeddings of document chunks.
+
+When a query is received, it is converted into an embedding vector and compared against stored vectors to find the most similar chunks.
+
+FAISS is optimized for speed and can handle millions of vectors efficiently.
+
+Advantages of FAISS include:
+- High performance
+- Scalability
+- Support for GPU acceleration
+
+However, it requires careful tuning for large-scale systems and may trade off accuracy for speed in approximate search methods.

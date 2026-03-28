@@ -1,0 +1,33 @@
+Prompt engineering is the process of designing inputs to guide large language models toward desired outputs.
+
+Effective prompts often include:
+- Clear instructions
+- Context or background information
+- Constraints (such as format or length)
+- Examples (few-shot prompting)
+
+Types of prompting techniques include:
+
+1. Zero-shot prompting:
+The model is given a task without examples.
+
+2. Few-shot prompting:
+The model is provided with examples to guide its behavior.
+
+3. Chain-of-thought prompting:
+The model is encouraged to reason step-by-step before answering.
+
+4. Structured prompting:
+Using formats like JSON or XML to enforce output structure.
+
+Good prompts reduce ambiguity and improve consistency.
+
+In production systems, prompts are often templated and dynamically filled with user input and retrieved context.
+
+Poor prompts can lead to hallucinations, vague answers, or incorrect outputs.
+
+Evaluation of prompts is important and can include:
+- Output correctness
+- Format validation
+- Latency
+- Token usage

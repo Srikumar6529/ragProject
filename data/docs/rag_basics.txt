@@ -1,0 +1,18 @@
+Retrieval-Augmented Generation (RAG) is a technique used to improve the performance of large language models by providing external knowledge at inference time.
+
+Instead of relying solely on the model's internal parameters, RAG retrieves relevant documents from a knowledge base and includes them as context for generation.
+
+The typical RAG pipeline consists of the following steps:
+
+1. Document ingestion: Raw documents are collected and stored.
+2. Chunking: Documents are split into smaller pieces for efficient retrieval.
+3. Embedding: Each chunk is converted into a vector representation using an embedding model.
+4. Indexing: These vectors are stored in a vector database such as FAISS.
+5. Retrieval: When a user query is received, the system retrieves the most relevant chunks based on similarity.
+6. Generation: The retrieved context is passed to a language model to generate a final answer.
+
+RAG systems are widely used in applications such as question answering, chatbots, enterprise search, and knowledge assistants.
+
+Advantages of RAG include improved factual accuracy, access to up-to-date information, and reduced hallucinations.
+
+However, challenges include retrieval quality, latency, and cost optimization.
