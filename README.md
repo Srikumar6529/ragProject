@@ -40,7 +40,7 @@ Core responsibilities:
 - embed chunks
 - build and query the FAISS index
 - retrieve relevant chunks for a question
-- call Claude with retrieved context
+- call Claude with the retrieved context
 - return answer, retrieved evidence, and evaluation data
 
 ### Frontend
@@ -54,7 +54,7 @@ The Streamlit frontend provides a lightweight interface for:
 ## Project Structure
 
 ```bash
-rag_job_project/
+rag_project/
 │
 ├── app/
 │   ├── main.py
