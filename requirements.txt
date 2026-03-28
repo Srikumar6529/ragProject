@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+streamlit
+faiss-cpu
+anthropic
+sentence-transformers
+numpy
+pydantic
